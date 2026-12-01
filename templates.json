@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "updated": "2026-12-01",
+  "templates": [
+    {
+      "id": "trai-tim-15",
+      "version": 1,
+      "name": "Trai tim_15",
+      "category": "Mẫu đơn giản",
+      "pro": false,
+      "video": {
+        "url": "https://github.com/vanminhbct-create/AQ-Visual-Studio-Templates/releases/download/mau-2026-12-01/trai-tim-15-v1.mp4",
+        "sha256": "acb17b197293e0b9f64ed49fbed60c70a4de30dd49f6b65a5df3829d219454bf",
+        "size": 18511014,
+        "duration": 25.045,
+        "width": 1920,
+        "height": 1080
+      },
+      "thumb": {
+        "url": "https://github.com/vanminhbct-create/AQ-Visual-Studio-Templates/releases/download/mau-2026-12-01/trai-tim-15-v1.jpg",
+        "sha256": "f161a2d1e1da551990be45bdadfc205702eb7b0a3f77e94a3135f8545ad64385"
+      }
+    }
+  ],
+  "fonts": []
+}
